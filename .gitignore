@@ -1,0 +1,16 @@
+# Entorno Virtual
+/venv/
+
+# Archivos de cache de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Archivos del editor/IDE
+.vscode/
+.idea/
+
+
+# Archivos de entorno
+.env
